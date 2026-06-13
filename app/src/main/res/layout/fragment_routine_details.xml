@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollRoutineDetails"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start">
+
+        <TextView
+            android:id="@+id/tvRoutineName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Routine Name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoutineType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Routine Type"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoutineTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Time Range"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoutineDays"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Active Days"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoutineNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notifications Enabled"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvRoutineSuggestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Suggestion loading..."
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvExecutionHistoryTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Execution history"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvNoHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/no_execution_history"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvExecutionHistory"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnEditRoutine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Routine"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnDeleteRoutine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Routine" />
+
+    </LinearLayout>
+</ScrollView>

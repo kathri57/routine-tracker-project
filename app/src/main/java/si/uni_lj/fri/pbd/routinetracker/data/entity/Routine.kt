@@ -1,0 +1,17 @@
+package si.uni_lj.fri.pbd.routinetracker.data.entity
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "routines")
+data class Routine(
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+
+    val name: String,
+    val type: String,
+    val startTime: Long,
+    val endTime: Long,
+    val days: String,
+    val notificationsEnabled: Boolean
+)

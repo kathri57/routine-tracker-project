@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RoutineTracker</string>
+    <string name="add_routine">Add Routine</string>
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="check_execution">Check execution</string>
+    <string name="no_execution_history">No execution history yet</string>
+</resources>

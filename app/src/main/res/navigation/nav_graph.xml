@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/routineListFragment">
+
+    <fragment
+        android:id="@+id/routineListFragment"
+        android:name="si.uni_lj.fri.pbd.routinetracker.RoutineListFragment"
+        android:label="Routines">
+
+        <action
+            android:id="@+id/action_routineListFragment_to_addEditRoutineFragment"
+            app:destination="@id/addEditRoutineFragment" />
+
+        <action
+            android:id="@+id/action_routineListFragment_to_routineDetailsFragment"
+            app:destination="@id/routineDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditRoutineFragment"
+        android:name="si.uni_lj.fri.pbd.routinetracker.AddEditRoutineFragment"
+        android:label="Add/Edit Routine">
+
+        <argument
+            android:name="routineId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/routineDetailsFragment"
+        android:name="si.uni_lj.fri.pbd.routinetracker.RoutineDetailsFragment"
+        android:label="Routine Details">
+
+        <argument
+            android:name="routineId"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_routineDetailsFragment_to_addEditRoutineFragment"
+            app:destination="@id/addEditRoutineFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="si.uni_lj.fri.pbd.routinetracker.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>

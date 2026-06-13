@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        app:key="notifications_enabled"
+        app:title="Enable Notifications"
+        app:defaultValue="true"/>
+
+    <EditTextPreference
+        app:key="advance_time"
+        app:title="Notification Advance Time (minutes)"
+        app:defaultValue="10"
+        android:inputType="number"
+        app:summary="Notify this many minutes before routine starts"/>
+
+    <EditTextPreference
+        app:key="city"
+        app:title="City"
+        app:summary="Used for weather recommendations"
+        app:defaultValue="Ljubljana, Slovenia"
+        app:useSimpleSummaryProvider="true"
+        android:inputType="text" />
+
+    <Preference
+        app:key="reset_app"
+        app:title="Reset App"
+        app:summary="Delete all routines and reset settings"/>
+
+</PreferenceScreen>
